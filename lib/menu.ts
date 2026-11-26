@@ -11,13 +11,15 @@ export type Category = {
   name: string;
   line: string;
   cta: string;
+  image: string; // عکس کاشی دسته در موبایل
+  focus?: string; // object-position عکس کاشی، مثلاً "50% 25%" (بالاتر = عکس رو از بالاتر نشون بده)
 };
 
 export const categories: Category[] = [
-  { id: "coffee", name: "Coffee", line: "Latte, made with a double espresso.", cta: "See coffee" },
-  { id: "cold-drinks", name: "Cold drinks", line: "Sunrise cooler, over crushed ice.", cta: "See cold drinks" },
-  { id: "pastry", name: "Pastry", line: "Strawberry croissant and berry tart.", cta: "See pastry" },
-  { id: "mains", name: "Mains", line: "Creamy penne, finished with parmesan.", cta: "See mains" },
+  { id: "coffee", name: "Coffee", line: "Latte, made with a double espresso.", cta: "See coffee", image: "/images/latte.jpg", focus: "50% 20%" },
+  { id: "cold-drinks", name: "Cold drinks", line: "Sunrise cooler, over crushed ice.", cta: "See cold drinks", image: "/images/sunrise-cooler.jpg" },
+  { id: "pastry", name: "Pastry", line: "Strawberry croissant and berry tart.", cta: "See pastry", image: "/images/tart.jpg" },
+  { id: "mains", name: "Mains", line: "Creamy penne, finished with parmesan.", cta: "See mains", image: "/images/creamy-penne.jpg" },
 ];
 
 export const featuredItems: MenuItem[] = [
